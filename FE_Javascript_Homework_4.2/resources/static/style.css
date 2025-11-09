@@ -1,0 +1,49 @@
+@charset "UTF-8";
+
+div {
+	
+	float: left;
+}
+
+.square{
+	border-style:solid;
+	border-width:1px;
+	border-color:black;
+	width:150px;
+	height:150px;
+	background-size: 150px 150px;
+}
+
+.column{
+	width:150px;
+	
+}
+
+.table{
+	witdh:100%;
+	padding-left:100px;
+}
+
+
+.redX{
+	background-image: url('../static/Red_X.png')
+}
+
+.blueO{
+	background-image: url('../static/Blue_O.png')
+	}
+
+#winner{
+	color:red;
+	font-size:18px;
+}
+
+#nextPlayer{
+	background-image: url('../static/Red_X.png');
+	width:50px;
+	height:50px;
+	background-size: 50px 50px;
+	
+}
+	
+	
